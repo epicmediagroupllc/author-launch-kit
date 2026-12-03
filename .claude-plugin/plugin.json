@@ -1,0 +1,13 @@
+{
+  "name": "author-launch-kit",
+  "version": "0.1.0",
+  "description": "Helps self-published authors prepare an Amazon KDP book package, plan a launch outreach campaign, and build a social media posting plan.",
+  "author": {
+    "name": "Epic Media Group, LLC (Wes Guerrier)",
+    "email": "wes@epicmediagroup.live",
+    "url": "https://epicmediagroup.live"
+  },
+  "homepage": "https://epicmediagroup.live",
+  "license": "MIT",
+  "keywords": ["self-publishing", "kdp", "book launch", "authors", "book marketing", "social media"]
+}

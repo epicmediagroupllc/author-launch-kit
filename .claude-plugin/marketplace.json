@@ -1,0 +1,15 @@
+{
+  "name": "author-launch-kit",
+  "owner": {
+    "name": "Epic Media Group, LLC",
+    "email": "wes@epicmediagroup.live"
+  },
+  "plugins": [
+    {
+      "name": "author-launch-kit",
+      "source": "./",
+      "description": "Helps self-published authors prepare an Amazon KDP book package, plan a launch outreach campaign, and build a social media posting plan."
+    }
+  ],
+  "description": "Helps self-published authors prepare an Amazon KDP book package, plan a launch outreach campaign, and build a social media posting plan."
+}
